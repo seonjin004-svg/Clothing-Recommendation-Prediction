@@ -38,16 +38,16 @@
 
 ## 5. 실행 방법
 
-1. Google Colab에 접속합니다.
-2. 파일 → 노트북 열기 → GitHub를 선택합니다.
-3. 다음 GitHub 저장소 주소를 입력합니다.
+GitHub 저장소에서 ipynb 파일과 CSV 데이터 파일을 다운로드한 후 아래 순서대로 실행합니다.
 
-   https://github.com/seonjin004-svg/Clothing-Recommendation-Prediction
-
-4. 기계학습실습_25011360_윤선진 (2).ipynb 파일을 선택합니다.
-5. 필요한 라이브러리를 설치합니다.
-6. 데이터 파일을 불러옵니다.
+1. Google Colab(https://colab.research.google.com/)에 접속합니다.
+2. 파일 → 노트북 업로드를 선택하고 `기계학습실습_25011360_윤선진 (2).ipynb` 파일을 업로드합니다.
+3. 우측 상단의 연결 버튼을 클릭합니다.
+4. 왼쪽의 파일(폴더 모양) 아이콘을 클릭합니다.
+5. 파일 업로드 버튼을 클릭하여 `Womens Clothing E-Commerce Reviews.csv` 파일을 업로드합니다.
+6. 데이터 파일이 `/content` 폴더에 업로드되었는지 확인합니다.
 7. 런타임 → 모두 실행을 선택하여 전체 코드를 실행합니다.
+8. 모델별 F1-score 및 성능 비교 그래프를 확인합니다.
 
 ## 6. 주요 실행 과정
 
